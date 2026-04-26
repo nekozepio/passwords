@@ -1,0 +1,129 @@
+.container {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: -apple-system, system-ui, sans-serif;
+  color: #1e293b;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: 800;
+  margin: 0;
+  color: #006319;
+}
+
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+  margin-bottom: 20px;
+}
+
+.input {
+  width: 100%;
+  padding: 12px 16px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  font-size: 1rem;
+  outline: none;
+  box-sizing: border-box;
+  appearance: none;
+}
+
+.addBox {
+  display: flex;
+  flex-direction: column; 
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.btnPrimary {
+  background: #006319;
+  color: #fff;
+  border: none;
+  padding: 14px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.serviceItem {
+  background: #f8fafc;
+  padding: 16px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  margin-bottom: 12px;
+}
+
+.passRow {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.passArea {
+  background: #fff;
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #e2e8f0;
+  font-family: monospace;
+  font-size: 0.85rem;
+  word-break: break-all; 
+  min-height: 20px;
+}
+
+.btnCopy {
+  background: #006319;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  width: 100%;
+}
+
+.btnDisabled {
+  background: #cbd5e1;
+  color: #94a3b8;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  cursor: not-allowed;
+  width: 100%;
+}
+
+.toast {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #1e293b;
+  color: #fff;
+  padding: 12px 24px;
+  border-radius: 12px;
+  box-shadow: 0 10px 15px -3px rgba(0,0,0,0.3);
+  z-index: 100;
+  white-space: nowrap;
+  animation: slideUp 0.3s ease-out;
+}
+
+@media (min-width: 600px) {
+  .container { padding: 40px 20px; }
+  .title { font-size: 2.5rem; }
+  .addBox { flex-direction: row; } 
+  .passRow { flex-direction: row; } 
+  .btnCopy, .btnDisabled { width: auto; min-width: 120px; }
+}
+
+@keyframes slideUp {
+  from { bottom: -50px; opacity: 0; }
+  to { bottom: 20px; opacity: 1; }
+}
