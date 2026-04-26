@@ -13,7 +13,7 @@
 ### 1.2. Перейдите в каталог
 
 ``` bash
-cd <путь до католога>/passowrds/my-password-web/
+cd <путь до католога>/passwords/my-password-web/
 ```
 
 ### 1.3. Соберите Docker-образ
